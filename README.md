@@ -71,9 +71,7 @@ flowchart LR
 
 <div align="center">
 
-**Showcase repository.** It holds the design, architecture and selected samples. The full source is private.<br>
-A live walkthrough of the working system is available on request.
-
-<sub>Part of the work of <a href="https://github.com/vikasappdeft-afk">Vikas Kumawat</a> · AI Innovation and Engineering Lead</sub>
+<sub>This repository holds the core design, documentation and selected modules. The full system runs in a private repository.</sub><br>
+<sub>Built by <a href="https://github.com/vikasappdeft-afk">Vikas Kumawat</a> · AI Innovation and Engineering Lead</sub>
 
 </div>
