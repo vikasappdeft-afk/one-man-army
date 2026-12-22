@@ -1,0 +1,7 @@
+{
+  "name": "onemanarmy",
+  "version": "2.1.10",
+  "description": "One Man Army: an AI-native delivery method. SDLC agents, quality gates, stack standards, QA hunt, deploy, DSR and Zoho QA loop.",
+  "author": { "name": "Vikas Kumawat", "url": "https://github.com/vikasappdeft-afk" },
+  "hooks": "./hooks/hooks.json"
+}
