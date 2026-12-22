@@ -66,6 +66,14 @@ flowchart LR
 | [`skills/lesson/SKILL.md`](skills/lesson/SKILL.md) | A full skill: turns a correction into a permanent project rule |
 | [`docs/agents.md`](docs/agents.md) | The full agent roster and what each one owns |
 | [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) | Plugin manifest |
+| [`scripts/validate.mjs`](scripts/validate.mjs) | Validates the plugin before it ships; runs in CI |
+
+## Checks
+
+```bash
+npm test            # tests for the validator
+npm run validate    # validates the manifest, every agent and every skill, and the links above
+```
 
 ---
 
