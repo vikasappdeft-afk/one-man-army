@@ -1,0 +1,11 @@
+{
+  "name": "one-man-army",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "validate": "node scripts/validate.mjs .",
+    "test": "node --test test/*.test.mjs"
+  }
+}
